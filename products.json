@@ -1,0 +1,50 @@
+[
+    {
+        "id": "17c6012a-fe8e-4f17-8362-693b67fbb75e",
+        "name": "Indomie Goreng",
+        "price": 3500,
+        "stock": 99
+    },
+    {
+        "id": "42e271dd-c68f-4c70-9387-f9b9058228f4",
+        "name": "Aqua 600ml",
+        "price": 4000,
+        "stock": 78
+    },
+    {
+        "id": "9f5c9e57-68fb-48db-9fbe-998b1a3f446c",
+        "name": "Teh Botol",
+        "price": 5000,
+        "stock": 60
+    },
+    {
+        "id": "5af7dc61-9e7f-4407-9c0f-604331c0555a",
+        "name": "Roti Coklat",
+        "price": 7500,
+        "stock": 40
+    },
+    {
+        "id": "c690d916-e54a-4471-9915-e6425d12fe76",
+        "name": "Susu UHT",
+        "price": 8000,
+        "stock": 30
+    },
+    {
+        "id": "8d57c879-c4c9-491a-9aab-d64928beb0aa",
+        "name": "Kopi Sachet",
+        "price": 2500,
+        "stock": 120
+    },
+    {
+        "id": "fa41f604-c99b-41f2-909d-09b56eedf199",
+        "name": "Chitato",
+        "price": 10000,
+        "stock": 25
+    },
+    {
+        "id": "1d879e10-0d2a-4398-ad57-9c08e6d5888c",
+        "name": "SilverQueen Mini",
+        "price": 12000.0,
+        "stock": 20
+    }
+]

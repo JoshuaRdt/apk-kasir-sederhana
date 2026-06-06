@@ -1,0 +1,28 @@
+[
+    {
+        "id": "6e41c447-3501-44e8-b364-0d168a375946",
+        "date": "2026-06-06 21:39:00",
+        "items": [
+            {
+                "id": "17c6012a-fe8e-4f17-8362-693b67fbb75e",
+                "name": "Indomie Goreng",
+                "price": 3500.0,
+                "qty": 1,
+                "subtotal": 3500.0
+            },
+            {
+                "id": "42e271dd-c68f-4c70-9387-f9b9058228f4",
+                "name": "Aqua 600ml",
+                "price": 4000.0,
+                "qty": 2,
+                "subtotal": 8000.0
+            }
+        ],
+        "subtotal": 11500.0,
+        "discount": 575.0,
+        "tax": 1092.5,
+        "grand_total": 12017.5,
+        "cash": 50000.0,
+        "change": 37982.5
+    }
+]

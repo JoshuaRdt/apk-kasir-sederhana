@@ -1,0 +1,42 @@
+{
+    "P001": {
+        "nama": "Indomie Goreng",
+        "harga": 3500,
+        "stok": 100
+    },
+    "P002": {
+        "nama": "Aqua 600ml",
+        "harga": 4000,
+        "stok": 80
+    },
+    "P003": {
+        "nama": "Teh Botol",
+        "harga": 5000,
+        "stok": 60
+    },
+    "P004": {
+        "nama": "Roti Coklat",
+        "harga": 7500,
+        "stok": 40
+    },
+    "P005": {
+        "nama": "Susu UHT",
+        "harga": 8000,
+        "stok": 30
+    },
+    "P006": {
+        "nama": "Kopi Sachet",
+        "harga": 2500,
+        "stok": 120
+    },
+    "P007": {
+        "nama": "Chitato",
+        "harga": 10000,
+        "stok": 25
+    },
+    "P008": {
+        "nama": "SilverQueen Mini",
+        "harga": 12000,
+        "stok": 20
+    }
+}
